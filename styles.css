@@ -11,10 +11,12 @@
     --navy2: #171C3A;
     --orange: #FF9D16;
     --amber: #F28A00;
+
     --white: #FFFFFF;
     --off: #F7F8FA;
     --text: #667085;
     --ink: #15182D;
+
     --border: #E8E8ED;
     --radius: 22px;
     --shadow: 0 20px 60px rgba(11, 15, 42, 0.10);
@@ -46,7 +48,10 @@ a {
     text-decoration: none;
 }
 
-button, input, select, textarea {
+button,
+input,
+select,
+textarea {
     font-family: inherit;
 }
 
@@ -54,6 +59,7 @@ button, input, select, textarea {
     width: min(92%, 1360px);
     margin: 0 auto;
 }
+
 
 /* =========================================================
    2. NOISE
@@ -68,6 +74,7 @@ button, input, select, textarea {
     z-index: 1000;
 }
 
+
 /* =========================================================
    3. NAVBAR
    ========================================================= */
@@ -76,18 +83,22 @@ button, input, select, textarea {
     position: sticky;
     top: 0;
     z-index: 1000;
+
     background: rgba(255, 255, 255, 0.97);
     backdrop-filter: blur(18px);
+
     border-bottom: 1px solid rgba(11, 15, 42, 0.08);
     box-shadow: 0 8px 30px rgba(11, 15, 42, 0.04);
 }
 
 .nav {
     height: 86px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
+
 
 /* ---------- Brand ---------- */
 
@@ -137,23 +148,33 @@ button, input, select, textarea {
     color: var(--orange);
 }
 
+
 /* ---------- Desktop navigation ---------- */
 
 .desktop-nav {
     display: flex;
     align-items: center;
+
     gap: 42px;
+
     margin-left: auto;
 }
 
 .desktop-nav a {
     color: #4D5366;
+
     text-decoration: none;
+
     font-size: 17px;
     font-weight: 600;
+
     line-height: 1;
+
     white-space: nowrap;
-    transition: color 0.2s ease, opacity 0.2s ease;
+
+    transition:
+        color 0.2s ease,
+        opacity 0.2s ease;
 }
 
 .desktop-nav a:hover {
@@ -168,65 +189,102 @@ button, input, select, textarea {
     margin-left: 0;
 }
 
+
 /* ---------- Navbar CTA ---------- */
 
 .btn {
     min-height: 48px;
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     gap: 10px;
+
     padding: 0 22px;
+
     border-radius: 999px;
-    background: linear-gradient( 110deg, var(--orange), var(--amber) );
+
+    background:
+        linear-gradient(
+            110deg,
+            var(--orange),
+            var(--amber)
+        );
+
     color: #101326 !important;
+
     text-decoration: none;
+
     font-weight: 800;
     font-size: 13px;
+
     border: 0;
-    box-shadow: 0 10px 35px rgba(255, 138, 0, 0.22);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    box-shadow:
+        0 10px 35px rgba(255, 138, 0, 0.22);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 .btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 15px 45px rgba(255, 138, 0, 0.34);
+
+    box-shadow:
+        0 15px 45px rgba(255, 138, 0, 0.34);
 }
 
 .btn-sm {
     min-height: 52px;
+
     min-width: 150px;
+
     padding: 0 25px;
+
     font-size: 15px;
+
     white-space: nowrap;
+
     margin-left: 4px;
 }
 
 .btn-ghost {
     background: #FFFFFF;
+
     border: 1px solid rgba(11, 15, 42, 0.16);
+
     color: var(--navy) !important;
+
     box-shadow: none;
 }
 
 .btn-ghost:hover {
     border-color: rgba(11, 15, 42, 0.28);
     background: #F8F9FC;
+
     box-shadow: none;
 }
 
 .btn-outline {
     background: transparent;
+
     color: var(--navy) !important;
+
     border: 1px solid rgba(11, 15, 42, 0.18);
+
     box-shadow: none;
 }
 
+
 /* ---------- Mobile menu ---------- */
 
-.menu-btn, .mobile-menu {
+.menu-btn,
+.mobile-menu {
     display: none;
 }
+
 
 /* =========================================================
    4. HERO
@@ -234,18 +292,27 @@ button, input, select, textarea {
 
 .hero {
     position: relative;
+
     background: #FFFFFF;
+
     color: var(--navy);
+
     min-height: 760px;
+
     overflow: hidden;
 }
 
 .hero-grid {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 88px;
+
     align-items: center;
+
     padding: 108px 0 88px;
+
     position: relative;
     z-index: 2;
 }
@@ -254,79 +321,113 @@ button, input, select, textarea {
     max-width: 650px;
 }
 
-.eyebrow, .kicker {
+.eyebrow,
+.kicker {
     font-size: 10px;
+
     font-weight: 800;
+
     letter-spacing: 0.2em;
+
     color: #8D93AB;
 }
 
 .eyebrow {
     display: flex;
+
     gap: 10px;
+
     align-items: center;
+
     color: #5F6577;
 }
 
 .eyebrow i {
     width: 22px;
     height: 2px;
+
     background: var(--orange);
+
     display: block;
 }
 
 .hero h1 {
     font-family: Sora, sans-serif;
+
     color: var(--navy);
+
     font-size: clamp(44px, 5.2vw, 76px);
+
     line-height: 1.03;
+
     letter-spacing: -0.055em;
+
     margin: 24px 0;
 }
 
 .hero h1 em {
     font-style: normal;
-    background: linear-gradient( 100deg, var(--orange), #D97700 );
+
+    background:
+        linear-gradient(
+            100deg,
+            var(--orange),
+            #D97700
+        );
+
     -webkit-background-clip: text;
     background-clip: text;
+
     color: transparent;
 }
 
 .hero-copy > p {
     color: #62697A;
+
     font-size: 16px;
+
     line-height: 1.8;
+
     max-width: 620px;
 }
 
 .hero-actions {
     display: flex;
+
     gap: 12px;
+
     margin: 31px 0 18px;
 }
 
 .micro-proof {
     font-size: 11px;
+
     color: #777D8E;
 }
 
 .micro-proof span {
     color: var(--orange);
+
     margin-right: 5px;
 }
+
 
 /* ---------- Hero decorative orbit ---------- */
 
 .hero-orbit {
     position: absolute;
+
     border: 1px solid rgba(255, 138, 0, 0.15);
+
     border-radius: 50%;
+
     transform: rotate(-25deg);
 }
 
 .orbit-a {
     width: 900px;
     height: 480px;
+
     left: -360px;
     top: -330px;
 }
@@ -334,20 +435,32 @@ button, input, select, textarea {
 .orbit-b {
     width: 920px;
     height: 520px;
+
     right: -420px;
     bottom: -360px;
 }
 
 .hero-glow {
     position: absolute;
+
     width: 520px;
     height: 520px;
+
     right: 7%;
     top: 15%;
-    background: radial-gradient( circle, rgba(255, 138, 0, 0.16), transparent 66% );
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 138, 0, 0.16),
+            transparent 66%
+        );
+
     filter: blur(5px);
+
     opacity: 0.65;
 }
+
 
 /* =========================================================
    5. HERO ILLUSTRATION
@@ -371,37 +484,56 @@ button, input, select, textarea {
     box-shadow: 0 28px 72px rgba(17, 21, 47, 0.12);
 }
 
+
 /* =========================================================
    7. HERO TRUST
    ========================================================= */
 
 .hero-trust {
     position: relative;
+
     z-index: 2;
+
     border-top: 1px solid rgba(11,15,42,.09);
+
     padding: 22px 0 30px;
+
     display: flex;
+
     align-items: center;
+
     gap: 24px;
+
     color: #7A8090;
+
     font-size: 9px;
+
     text-transform: uppercase;
+
     letter-spacing: 0.13em;
 }
 
 .trust-line {
     height: 1px;
+
     background: rgba(11,15,42,.10);
+
     flex: 1;
 }
 
 .mini-logos {
     display: flex;
+
     gap: 30px;
+
     color: #747A8C;
-    font: 600 11px Sora;
+
+    font:
+        600 11px Sora;
+
     opacity: 0.65;
 }
+
 
 /* =========================================================
    8. GROWTH MESSAGE
@@ -437,6 +569,7 @@ button, input, select, textarea {
     line-height: 1.85;
 }
 
+
 /* =========================================================
    9. GENERAL SECTIONS
    ========================================================= */
@@ -451,9 +584,13 @@ button, input, select, textarea {
 
 .section-head {
     display: flex;
+
     justify-content: space-between;
+
     align-items: end;
+
     gap: 70px;
+
     margin-bottom: 58px;
 }
 
@@ -463,13 +600,17 @@ button, input, select, textarea {
 
 .section-head > p {
     max-width: 470px;
+
     color: var(--text);
+
     font-size: 13px;
+
     line-height: 1.85;
 }
 
 .kicker {
     display: block;
+
     margin-bottom: 14px;
 }
 
@@ -477,14 +618,28 @@ button, input, select, textarea {
     color: var(--orange);
 }
 
-.section h2, .ai-copy h2, .results h2, .audit h2, .trust-grid h2, .faq h2 {
-    font: 600 clamp(34px, 4.3vw, 58px) / 1.08 Sora;
+.section h2,
+.ai-copy h2,
+.results h2,
+.audit h2,
+.trust-grid h2,
+.faq h2 {
+    font:
+        600 clamp(34px, 4.3vw, 58px) / 1.08
+        Sora;
+
     letter-spacing: -0.045em;
 }
 
-.section h2 span, .ai-copy h2 span, .results h2 span, .audit h2 span, .trust-grid h2 span, .faq h2 span {
+.section h2 span,
+.ai-copy h2 span,
+.results h2 span,
+.audit h2 span,
+.trust-grid h2 span,
+.faq h2 span {
     color: var(--orange);
 }
+
 
 /* =========================================================
    9. SERVICES
@@ -575,90 +730,130 @@ button, input, select, textarea {
     color: var(--orange);
 }
 
+
 /* =========================================================
    10. AI SECTION
    ========================================================= */
 
 .ai-band {
     background: var(--navy);
+
     color: #FFFFFF;
+
     padding: 120px 0;
+
     position: relative;
+
     overflow: hidden;
 }
 
 .ai-band::after {
     content: "";
+
     position: absolute;
+
     width: 600px;
     height: 600px;
+
     right: -300px;
     top: -300px;
+
     border: 1px solid rgba(255,138,0,.22);
+
     border-radius: 50%;
-    box-shadow: 0 0 0 100px rgba(255,138,0,.025), 0 0 0 200px rgba(255,138,0,.018);
+
+    box-shadow:
+        0 0 0 100px rgba(255,138,0,.025),
+        0 0 0 200px rgba(255,138,0,.018);
 }
 
 .ai-grid {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 100px;
+
     align-items: center;
+
     position: relative;
+
     z-index: 2;
 }
 
 .ai-copy p {
     color: #AEB4CA;
+
     max-width: 500px;
+
     margin: 22px 0;
 }
 
 .text-link {
     color: #FFFFFF;
+
     text-decoration: none;
+
     font-weight: 800;
+
     font-size: 12px;
 }
 
 .text-link span {
     color: var(--orange);
+
     margin-left: 7px;
 }
 
 .ai-features {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 16px;
 }
 
 .ai-features > div {
     border: 1px solid rgba(255,255,255,.10);
+
     background: rgba(255,255,255,.045);
+
     border-radius: 18px;
+
     padding: 28px;
+
     min-height: 165px;
 }
 
 .ai-features span {
     color: var(--orange);
+
     font-size: 9px;
+
     font-weight: 800;
+
     display: block;
+
     margin-bottom: 20px;
 }
 
 .ai-features b {
-    font: 600 15px Sora;
+    font:
+        600 15px Sora;
+
     display: block;
 }
 
 .ai-features small {
     display: block;
+
     color: #9097B0;
+
     font-size: 10px;
+
     margin-top: 8px;
 }
+
 
 /* =========================================================
    11. INDUSTRIES
@@ -666,35 +861,57 @@ button, input, select, textarea {
 
 .industry-grid {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
     gap: 16px;
 }
 
 .industry-grid div {
     background: #FFFFFF;
+
     border: 1px solid rgba(11,15,42,.10);
+
     min-height: 132px;
+
     border-radius: 19px;
+
     padding: 23px;
+
     display: flex;
+
     flex-direction: column;
+
     justify-content: space-between;
+
     font-size: 21px;
+
     color: var(--orange);
-    box-shadow: 0 8px 30px rgba(11,15,42,.035);
-    transition: transform .25s ease, box-shadow .25s ease;
+
+    box-shadow:
+        0 8px 30px rgba(11,15,42,.035);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
 }
 
 .industry-grid div:hover {
     transform: translateY(-4px);
-    box-shadow: 0 18px 45px rgba(11,15,42,.10);
+
+    box-shadow:
+        0 18px 45px rgba(11,15,42,.10);
 }
 
 .industry-grid span {
     font-size: 12px;
+
     color: var(--ink);
+
     font-weight: 700;
 }
+
 
 /* =========================================================
    12. RESULTS
@@ -702,39 +919,56 @@ button, input, select, textarea {
 
 .results {
     background: var(--navy);
+
     color: #FFFFFF;
+
     padding: 118px 0;
+
     position: relative;
+
     overflow: hidden;
 }
 
 .results::before {
     content: "";
+
     position: absolute;
+
     width: 800px;
     height: 800px;
+
     border: 1px solid rgba(255,138,0,.13);
+
     border-radius: 50%;
+
     right: -520px;
     top: -420px;
 }
 
 .results-intro {
     position: relative;
+
     z-index: 2;
 }
 
 .stats {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
     border-top: 1px solid rgba(255,255,255,.11);
+
     margin-top: 68px;
+
     position: relative;
+
     z-index: 2;
 }
 
 .stat {
     padding: 42px 34px;
+
     border-right: 1px solid rgba(255,255,255,.11);
 }
 
@@ -747,22 +981,31 @@ button, input, select, textarea {
 }
 
 .stat b {
-    font: 600 clamp(38px, 5vw, 65px) Sora;
+    font:
+        600 clamp(38px, 5vw, 65px) Sora;
+
     letter-spacing: -0.06em;
 }
 
 .stat em {
-    font: 600 26px Sora;
+    font:
+        600 26px Sora;
+
     color: var(--orange);
+
     font-style: normal;
 }
 
 .stat span {
     display: block;
+
     color: #858CA6;
+
     font-size: 10px;
+
     margin-top: 8px;
 }
+
 
 /* =========================================================
    13. WORK / CASE STUDIES
@@ -770,14 +1013,19 @@ button, input, select, textarea {
 
 .work-grid {
     display: grid;
+
     grid-template-columns: 1.2fr .8fr;
+
     gap: 20px;
 }
 
 .case {
     background: #FFFFFF;
+
     border: 1px solid var(--border);
+
     border-radius: 22px;
+
     overflow: hidden;
 }
 
@@ -787,8 +1035,11 @@ button, input, select, textarea {
 
 .case-art {
     height: 275px;
+
     position: relative;
+
     overflow: hidden;
+
     padding: 20px;
 }
 
@@ -798,65 +1049,109 @@ button, input, select, textarea {
 
 .case-art > span {
     position: relative;
+
     z-index: 2;
+
     background: rgba(11,15,42,.72);
+
     color: #FFFFFF;
+
     padding: 7px 10px;
+
     border-radius: 99px;
+
     font-size: 8px;
+
     letter-spacing: .14em;
+
     font-weight: 800;
 }
 
 .art-realestate {
-    background: radial-gradient( circle at 70% 40%, #FFB020, transparent 26% ), linear-gradient( 135deg, #151A3D 0%, #07091C 100% );
+    background:
+        radial-gradient(
+            circle at 70% 40%,
+            #FFB020,
+            transparent 26%
+        ),
+        linear-gradient(
+            135deg,
+            #151A3D 0%,
+            #07091C 100%
+        );
 }
 
 .art-realestate::after {
     content: "";
+
     position: absolute;
+
     width: 500px;
     height: 500px;
+
     border: 1px solid rgba(255,255,255,.16);
+
     border-radius: 50%;
+
     right: -170px;
     bottom: -240px;
 }
 
 .fake-ui {
     position: absolute;
+
     left: 11%;
     bottom: 14%;
+
     width: 54%;
+
     padding: 22px;
+
     border: 1px solid rgba(255,255,255,.12);
+
     border-radius: 17px;
+
     background: rgba(255,255,255,.08);
+
     backdrop-filter: blur(10px);
+
     color: #FFFFFF;
 }
 
 .fake-ui b {
-    font: 600 39px Sora;
+    font:
+        600 39px Sora;
+
     display: block;
 }
 
 .fake-ui small {
     font-size: 9px;
+
     color: #A9AEC0;
 }
 
 .fake-bars {
     height: 75px;
+
     display: flex;
+
     gap: 8px;
+
     align-items: end;
+
     margin-top: 16px;
 }
 
 .fake-bars i {
     width: 15%;
-    background: linear-gradient( #FFB020, #FF8A00 );
+
+    background:
+        linear-gradient(
+            #FFB020,
+            #FF8A00
+        );
+
     border-radius: 5px 5px 0 0;
 }
 
@@ -881,66 +1176,110 @@ button, input, select, textarea {
 }
 
 .art-d2c {
-    background: linear-gradient( 145deg, #F5E4D2, #CBB9FF 55%, #101331 );
+    background:
+        linear-gradient(
+            145deg,
+            #F5E4D2,
+            #CBB9FF 55%,
+            #101331
+        );
 }
 
 .product-orb {
     width: 115px;
     height: 115px;
+
     border-radius: 50%;
-    background: linear-gradient( 145deg, #FFFFFF, #F1B25C );
-    box-shadow: 0 30px 60px rgba(0,0,0,.22);
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF,
+            #F1B25C
+        );
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.22);
+
     display: grid;
     place-items: center;
-    font: 700 45px Sora;
+
+    font:
+        700 45px Sora;
+
     color: #101331;
+
     position: absolute;
+
     right: 24%;
     top: 25%;
 }
 
 .art-saas {
-    background: linear-gradient( 145deg, #0E1230, #30396E );
+    background:
+        linear-gradient(
+            145deg,
+            #0E1230,
+            #30396E
+        );
 }
 
 .signal {
     position: absolute;
+
     right: 17%;
     bottom: 20%;
-    font: 600 52px Sora;
+
+    font:
+        600 52px Sora;
+
     color: #FFFFFF;
 }
 
 .case-copy {
     padding: 23px;
+
     display: flex;
+
     justify-content: space-between;
+
     gap: 20px;
 }
 
 .case-copy small {
     font-size: 9px;
+
     color: #858B9F;
+
     text-transform: uppercase;
+
     letter-spacing: .08em;
 }
 
 .case-copy h3 {
-    font: 600 16px Sora;
+    font:
+        600 16px Sora;
+
     margin-top: 6px;
 }
 
 .case-copy strong {
-    font: 600 25px Sora;
+    font:
+        600 25px Sora;
+
     color: var(--orange);
+
     white-space: nowrap;
 }
 
 .case-copy strong small {
     display: block;
+
     color: #8C91A0;
+
     text-align: right;
 }
+
 
 /* =========================================================
    14. PROCESS
@@ -948,6 +1287,7 @@ button, input, select, textarea {
 
 .process {
     background: #0F1432;
+
     color: #FFFFFF;
 }
 
@@ -957,14 +1297,20 @@ button, input, select, textarea {
 
 .timeline {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
     gap: 0;
+
     border-top: 1px solid rgba(255,255,255,.12);
 }
 
 .step {
     padding: 32px 28px 0;
+
     border-right: 1px solid rgba(255,255,255,.12);
+
     min-height: 220px;
 }
 
@@ -978,18 +1324,24 @@ button, input, select, textarea {
 
 .step > span {
     color: var(--orange);
-    font: 600 13px Sora;
+
+    font:
+        600 13px Sora;
 }
 
 .step h3 {
-    font: 600 22px Sora;
+    font:
+        600 22px Sora;
+
     margin: 28px 0 8px;
 }
 
 .step p {
     color: #9298B0;
+
     font-size: 11px;
 }
+
 
 /* =========================================================
    15. FOUNDERS
@@ -997,124 +1349,194 @@ button, input, select, textarea {
 
 .founder-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
     gap: 15px;
 }
 
 .founder {
     background: #FFFFFF;
+
     border: 1px solid var(--border);
+
     border-radius: 22px;
+
     overflow: hidden;
+
     padding-bottom: 23px;
 }
 
 .portrait {
     height: 330px;
+
     position: relative;
+
     background: #DDD;
 }
 
 .portrait::after {
     content: "";
+
     position: absolute;
+
     inset: 0;
-    background: linear-gradient( 0deg, rgba(11,15,42,.6), transparent 55% );
+
+    background:
+        linear-gradient(
+            0deg,
+            rgba(11,15,42,.6),
+            transparent 55%
+        );
 }
 
 .portrait span {
     position: absolute;
+
     z-index: 2;
+
     bottom: 18px;
     left: 20px;
+
     color: #FFFFFF;
+
     font-size: 8px;
+
     letter-spacing: .16em;
+
     font-weight: 800;
 }
 
 .p1 {
-    background: linear-gradient( 145deg, #D7D2CB, #303249 );
+    background:
+        linear-gradient(
+            145deg,
+            #D7D2CB,
+            #303249
+        );
 }
 
 .p2 {
-    background: linear-gradient( 145deg, #E4D7C6, #59617E );
+    background:
+        linear-gradient(
+            145deg,
+            #E4D7C6,
+            #59617E
+        );
 }
 
 .p3 {
-    background: linear-gradient( 145deg, #B8C3D2, #171B38 );
+    background:
+        linear-gradient(
+            145deg,
+            #B8C3D2,
+            #171B38
+        );
 }
 
 .p4 {
-    background: linear-gradient( 145deg, #D8CFC2, #252B49 );
+    background:
+        linear-gradient(
+            145deg,
+            #D8CFC2,
+            #252B49
+        );
 }
 
 .founder h3 {
-    font: 600 19px Sora;
+    font:
+        600 19px Sora;
+
     margin: 20px 20px 3px;
 }
 
 .founder p {
     font-size: 11px;
+
     color: var(--text);
+
     margin: 0 20px;
 }
 
 .founder .role {
     color: var(--orange);
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1.5;
-    margin-bottom: 10px;
+
+    font-weight: 700;
 }
 
 .socials {
     display: flex;
+
     gap: 8px;
+
     margin: 17px 20px 0;
 }
 
 .socials a {
     width: 30px;
     height: 30px;
+
     border: 1px solid var(--border);
+
     border-radius: 50%;
+
     display: grid;
     place-items: center;
+
     color: var(--navy);
+
     text-decoration: none;
+
     font-size: 9px;
+
     font-weight: 800;
 }
 
 .mission {
     margin-top: 28px;
+
     border: 1px solid rgba(11,15,42,.10);
+
     background: #FFFFFF;
+
     border-radius: 22px;
+
     padding: 38px;
+
     display: grid;
+
     grid-template-columns: auto 1fr auto;
+
     gap: 20px;
+
     align-items: center;
 }
 
 .mission span {
-    font: 600 62px Georgia;
+    font:
+        600 62px Georgia;
+
     color: var(--orange);
+
     line-height: .7;
 }
 
 .mission p {
-    font: 500 19px Sora;
+    font:
+        500 19px Sora;
+
     max-width: 750px;
 }
 
 .mission b {
     font-size: 9px;
+
     color: #858B9F;
+
     white-space: nowrap;
 }
+
 
 /* =========================================================
    16. TRUST
@@ -1122,28 +1544,39 @@ button, input, select, textarea {
 
 .trust-section {
     background: #FFFFFF;
+
     padding: 85px 0;
+
     border-top: 1px solid var(--border);
+
     border-bottom: 1px solid var(--border);
 }
 
 .trust-grid {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 50px;
+
     align-items: center;
 }
 
 .badges {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 12px;
 }
 
 .badges div {
     border: 1px solid var(--border);
+
     border-radius: 18px;
+
     padding: 24px;
+
     font-size: 25px;
 }
 
@@ -1157,15 +1590,21 @@ button, input, select, textarea {
 
 .badges b {
     display: block;
-    font: 600 15px Sora;
+
+    font:
+        600 15px Sora;
+
     color: var(--ink);
+
     margin: 10px 0 4px;
 }
 
 .badges small {
     font-size: 9px;
+
     color: var(--text);
 }
+
 
 /* =========================================================
    17. TESTIMONIAL
@@ -1173,53 +1612,77 @@ button, input, select, textarea {
 
 .quote-card {
     background: #FFFFFF;
+
     border: 1px solid var(--border);
+
     border-radius: 25px;
+
     padding: 48px;
+
     max-width: 850px;
+
     margin: auto;
+
     box-shadow: var(--shadow);
 }
 
 .quote-mark {
-    font: 600 65px Georgia;
+    font:
+        600 65px Georgia;
+
     color: var(--orange);
+
     height: 35px;
 }
 
 .quote-card blockquote {
-    font: 500 25px/1.4 Sora;
+    font:
+        500 25px/1.4 Sora;
+
     letter-spacing: -0.025em;
+
     margin: 12px 0 35px;
 }
 
 .person {
     display: flex;
+
     align-items: center;
+
     gap: 12px;
 }
 
 .avatar {
     width: 40px;
     height: 40px;
+
     border-radius: 50%;
+
     background: var(--navy);
+
     color: #FFFFFF;
+
     display: grid;
     place-items: center;
-    font: 700 12px Sora;
+
+    font:
+        700 12px Sora;
 }
 
 .person b {
     display: block;
+
     font-size: 11px;
 }
 
 .person span {
     display: block;
+
     color: var(--text);
+
     font-size: 9px;
 }
+
 
 /* =========================================================
    18. PRICING
@@ -1227,6 +1690,7 @@ button, input, select, textarea {
 
 .pricing {
     background: var(--navy);
+
     color: #FFFFFF;
 }
 
@@ -1236,91 +1700,131 @@ button, input, select, textarea {
 
 .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
     gap: 12px;
 }
 
 .price {
     background: #151A3D;
+
     border: 1px solid rgba(255,255,255,.10);
+
     border-radius: 21px;
+
     padding: 28px;
+
     position: relative;
+
     min-height: 450px;
 }
 
 .price.featured {
     border-color: rgba(255,138,0,.55);
-    box-shadow: 0 0 55px rgba(255,138,0,.08);
+
+    box-shadow:
+        0 0 55px rgba(255,138,0,.08);
 }
 
 .popular {
     position: absolute;
+
     right: 18px;
     top: 18px;
+
     background: var(--orange);
+
     color: #101326;
+
     font-size: 8px;
+
     font-weight: 900;
+
     padding: 6px 8px;
+
     border-radius: 99px;
 }
 
 .price > span {
     font-size: 9px;
+
     color: var(--orange);
+
     letter-spacing: .15em;
+
     font-weight: 800;
 }
 
 .price h3 {
-    font: 600 22px Sora;
+    font:
+        600 22px Sora;
+
     margin: 9px 0;
 }
 
 .price p {
     color: #9298B0;
+
     font-size: 10px;
+
     min-height: 43px;
 }
 
 .price-num {
-    font: 600 28px Sora;
+    font:
+        600 28px Sora;
+
     margin-top: 25px;
 }
 
 .price > small {
     font-size: 8px;
+
     color: #707790;
 }
 
 .price ul {
     list-style: none;
+
     border-top: 1px solid rgba(255,255,255,.10);
+
     margin-top: 20px;
+
     padding-top: 18px;
 }
 
 .price li {
     font-size: 10px;
+
     color: #B5BBCE;
+
     margin: 8px 0;
 }
 
 .price li::before {
     content: "✓";
+
     color: var(--orange);
+
     margin-right: 8px;
 }
 
 .price > a {
     position: absolute;
+
     bottom: 25px;
+
     color: #FFFFFF;
+
     text-decoration: none;
+
     font-size: 10px;
+
     font-weight: 800;
 }
+
 
 /* =========================================================
    19. FAQ
@@ -1328,13 +1832,17 @@ button, input, select, textarea {
 
 .faq-grid {
     display: grid;
+
     grid-template-columns: .8fr 1.2fr;
+
     gap: 80px;
 }
 
 .faq-grid > div:first-child p {
     font-size: 12px;
+
     color: var(--text);
+
     margin: 20px 0;
 }
 
@@ -1344,20 +1852,28 @@ button, input, select, textarea {
 
 .accordion details {
     border-bottom: 1px solid rgba(11,15,42,.13);
+
     padding: 18px 0;
 }
 
 .accordion summary {
     cursor: pointer;
+
     list-style: none;
-    font: 600 14px Sora;
+
+    font:
+        600 14px Sora;
+
     display: flex;
+
     justify-content: space-between;
 }
 
 .accordion summary::after {
     content: "+";
+
     color: var(--orange);
+
     font-size: 18px;
 }
 
@@ -1367,9 +1883,12 @@ button, input, select, textarea {
 
 .accordion p {
     font-size: 11px;
+
     color: var(--text);
+
     padding: 12px 20px 0 0;
 }
+
 
 /* =========================================================
    20. BLOG / INSIGHTS
@@ -1381,108 +1900,167 @@ button, input, select, textarea {
 
 .dark-ghost {
     background: #FFFFFF;
+
     border-color: var(--border);
+
     color: var(--navy) !important;
 }
 
 .blog-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
     gap: 20px;
 }
 
 .blog {
     border: 1px solid var(--border);
+
     border-radius: 21px;
+
     overflow: hidden;
+
     background: var(--off);
+
     padding-bottom: 30px;
 }
 
 .blog-img {
     height: 190px;
-    background: linear-gradient( 135deg, #151A3D, #292F63 );
+
+    background:
+        linear-gradient(
+            135deg,
+            #151A3D,
+            #292F63
+        );
+
     display: grid;
+
     place-items: center;
+
     color: #FFFFFF;
-    font: 600 17px Sora;
+
+    font:
+        600 17px Sora;
+
     letter-spacing: .08em;
 }
 
 .blog > span {
     display: inline-block;
+
     color: var(--orange);
+
     font-size: 8px;
+
     font-weight: 900;
+
     letter-spacing: .13em;
+
     margin: 22px 22px 6px;
 }
 
 .blog h3 {
-    font: 600 17px Sora;
+    font:
+        600 17px Sora;
+
     margin: 0 22px 10px;
+
     line-height: 1.25;
 }
 
 .blog p {
     font-size: 10px;
+
     color: var(--text);
+
     margin: 0 22px 18px;
 }
 
 .blog a {
     font-size: 10px;
+
     font-weight: 800;
+
     color: var(--navy);
+
     margin: 0 22px;
+
     text-decoration: none;
 }
+
 
 /* =========================================================
    21. AUDIT
    ========================================================= */
 
 .audit {
-    background: linear-gradient( 120deg, #111634, #0B0F2A );
+    background:
+        linear-gradient(
+            120deg,
+            #111634,
+            #0B0F2A
+        );
+
     color: #FFFFFF;
+
     padding: 120px 0;
+
     position: relative;
+
     overflow: hidden;
 }
 
 .audit::before {
     content: "";
+
     position: absolute;
+
     width: 500px;
     height: 500px;
+
     border-radius: 50%;
+
     border: 1px solid rgba(255,138,0,.18);
+
     right: -240px;
     bottom: -300px;
 }
 
 .audit-grid {
     display: grid;
+
     grid-template-columns: .8fr 1.2fr;
+
     gap: 80px;
+
     position: relative;
+
     z-index: 2;
 }
 
 .audit-copy p {
     color: #9CA3BA;
+
     font-size: 12px;
+
     max-width: 480px;
+
     margin: 20px 0;
 }
 
 .audit-points {
     display: grid;
+
     gap: 8px;
 }
 
 .audit-points span {
     font-size: 10px;
+
     color: #D2D5DF;
 }
 
@@ -1492,54 +2070,86 @@ button, input, select, textarea {
 
 .audit-form {
     background: #FFFFFF;
+
     color: var(--ink);
+
     border-radius: 24px;
+
     padding: 28px;
-    box-shadow: 0 30px 80px rgba(0,0,0,.25);
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.25);
 }
 
 .form-row {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 12px;
 }
 
 .audit-form label {
     display: block;
+
     font-size: 9px;
+
     font-weight: 800;
+
     margin-bottom: 14px;
+
     color: #5B6172;
 }
 
-.audit-form input, .audit-form select, .audit-form textarea {
+.audit-form input,
+.audit-form select,
+.audit-form textarea {
     display: block;
+
     width: 100%;
+
     border: 1px solid #E1E3E9;
+
     border-radius: 10px;
+
     padding: 12px 13px;
-    font: 400 13px Inter;
+
+    font:
+        400 13px Inter;
+
     margin-top: 6px;
+
     outline: none;
+
     background: #FFFFFF;
+
     color: var(--ink);
 }
 
-.audit-form input:focus, .audit-form select:focus, .audit-form textarea:focus {
+.audit-form input:focus,
+.audit-form select:focus,
+.audit-form textarea:focus {
     border-color: var(--orange);
-    box-shadow: 0 0 0 3px rgba(255,138,0,.09);
+
+    box-shadow:
+        0 0 0 3px rgba(255,138,0,.09);
 }
 
 .submit {
     width: 100%;
+
     cursor: pointer;
+
     margin-top: 2px;
 }
 
 .form-note {
     text-align: center;
+
     color: #969BA9 !important;
+
     font-size: 8px !important;
+
     margin: 9px 0 0 !important;
 }
 
@@ -1557,13 +2167,20 @@ button, input, select, textarea {
 
 .success {
     display: none;
+
     background: #EDF9F0;
+
     color: #26733D;
+
     border-radius: 9px;
+
     padding: 10px;
+
     margin-top: 12px;
+
     font-size: 9px;
 }
+
 
 /* =========================================================
    22. FOOTER
@@ -1571,14 +2188,20 @@ button, input, select, textarea {
 
 .footer {
     background: var(--navy);
+
     color: #FFFFFF;
+
     padding-top: 80px;
 }
 
 .footer-top {
     display: grid;
-    grid-template-columns: 1.15fr 1.4fr 1fr .8fr;
+
+    grid-template-columns:
+        1.15fr 1.4fr 1fr .8fr;
+
     gap: 35px;
+
     padding-bottom: 65px;
 }
 
@@ -1621,8 +2244,11 @@ button, input, select, textarea {
 
 .footer-brand p {
     color: #9298B0;
+
     font-size: 10px;
+
     max-width: 280px;
+
     margin: 20px 0;
 }
 
@@ -1632,32 +2258,43 @@ button, input, select, textarea {
 
 .socials.large a {
     border-color: rgba(255,255,255,.13);
+
     color: #FFFFFF;
 }
 
 .footer-col h3 {
-    font: 600 13px Sora;
+    font:
+        600 13px Sora;
+
     margin-bottom: 17px;
 }
 
 .footer-col h3::after {
     content: "";
+
     display: block;
+
     width: 32px;
     height: 2px;
+
     background: var(--orange);
+
     margin-top: 9px;
 }
 
 .footer-links {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     gap: 9px 18px;
 }
 
 .footer-links a {
     font-size: 9px;
+
     color: #C9CCDB;
+
     text-decoration: none;
 }
 
@@ -1667,34 +2304,50 @@ button, input, select, textarea {
 
 .newsletter p {
     color: #9298B0;
+
     font-size: 10px;
 }
 
 .newsletter form {
     display: flex;
+
     margin-top: 15px;
+
     border: 1px solid rgba(255,255,255,.13);
+
     border-radius: 10px;
+
     overflow: hidden;
 }
 
 .newsletter input {
     min-width: 0;
+
     flex: 1;
+
     background: transparent;
+
     border: 0;
+
     padding: 12px;
+
     color: #FFFFFF;
+
     outline: none;
+
     font-size: 10px;
 }
 
 .newsletter button {
     width: 43px;
+
     border: 0;
+
     background: var(--orange);
+
     font-weight: 900;
 }
+
 
 /* =========================================================
    23. CONTACT STRIP
@@ -1702,17 +2355,26 @@ button, input, select, textarea {
 
 .contact-strip {
     border-top: 1px solid rgba(255,255,255,.10);
+
     border-bottom: 1px solid rgba(255,255,255,.10);
+
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-columns:
+        repeat(4, 1fr);
 }
 
 .contact-strip a {
     padding: 24px 16px;
+
     display: flex;
+
     gap: 13px;
+
     text-decoration: none;
+
     color: #FFFFFF;
+
     border-right: 1px solid rgba(255,255,255,.10);
 }
 
@@ -1726,20 +2388,26 @@ button, input, select, textarea {
 
 .contact-strip b {
     color: var(--orange);
+
     font-size: 22px;
 }
 
 .contact-strip strong {
     display: block;
+
     font-size: 10px;
 }
 
 .contact-strip small {
     display: block;
+
     color: #777F9A;
+
     font-size: 8px;
+
     margin-top: 3px;
 }
+
 
 /* =========================================================
    24. COPYRIGHT
@@ -1751,15 +2419,22 @@ button, input, select, textarea {
 
 .copyright .container {
     min-height: 60px;
+
     display: flex;
+
     align-items: center;
+
     justify-content: space-between;
+
     gap: 20px;
 }
 
-.copyright span, .copyright a {
+.copyright span,
+.copyright a {
     font-size: 8px;
+
     color: #747B93;
+
     text-decoration: none;
 }
 
@@ -1769,8 +2444,10 @@ button, input, select, textarea {
 
 .copyright div {
     display: flex;
+
     gap: 16px;
 }
+
 
 /* =========================================================
    25. WHATSAPP
@@ -1778,24 +2455,36 @@ button, input, select, textarea {
 
 .desktop-whatsapp {
     position: fixed;
+
     right: 22px;
     bottom: 22px;
+
     width: 52px;
     height: 52px;
+
     border-radius: 50%;
+
     background: #25D366;
+
     color: #FFFFFF;
+
     display: grid;
     place-items: center;
+
     font-size: 11px;
+
     font-weight: 900;
+
     z-index: 90;
-    box-shadow: 0 12px 30px rgba(0,0,0,.22);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.22);
 }
 
 .mobile-actions {
     display: none;
 }
+
 
 /* =========================================================
    26. SCROLL REVEAL
@@ -1803,12 +2492,17 @@ button, input, select, textarea {
 
 .reveal {
     opacity: 0;
+
     transform: translateY(24px);
-    transition: opacity .7s ease, transform .7s ease;
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
 }
 
 .reveal.visible {
     opacity: 1;
+
     transform: none;
 }
 
@@ -1820,11 +2514,13 @@ button, input, select, textarea {
     transition-delay: .16s;
 }
 
+
 /* =========================================================
    27. DESKTOP
    ========================================================= */
 
 @media (min-width: 1200px) {
+
     .founder-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
@@ -1845,13 +2541,18 @@ button, input, select, textarea {
     }
 }
 
+
 /* =========================================================
    28. TABLET / 1024px
    ========================================================= */
 
 @media (max-width: 1024px) {
+
     .container {
-        width: min( 100% - 48px, 1180px );
+        width: min(
+            100% - 48px,
+            1180px
+        );
     }
 
     .desktop-nav {
@@ -1863,11 +2564,11 @@ button, input, select, textarea {
     }
 
     .desktop-nav .btn-sm {
-        min-width: 120px;
-        min-height: 46px;
-        padding: 0 16px;
-        font-size: 14px;
-    }
+    min-width: 120px;
+    min-height: 46px;
+    padding: 0 16px;
+    font-size: 14px;
+}
 
     .hero-grid {
         gap: 45px;
@@ -1882,11 +2583,13 @@ button, input, select, textarea {
     }
 
     .industry-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns:
+            repeat(3, 1fr);
     }
 
     .pricing-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns:
+            repeat(2, 1fr);
     }
 
     .founder-grid {
@@ -1894,7 +2597,8 @@ button, input, select, textarea {
     }
 
     .footer-top {
-        grid-template-columns: 1fr 1.4fr 1fr;
+        grid-template-columns:
+            1fr 1.4fr 1fr;
     }
 
     .newsletter {
@@ -1902,13 +2606,18 @@ button, input, select, textarea {
     }
 }
 
+
 /* =========================================================
    29. MOBILE / 768px
    ========================================================= */
 
 @media (max-width: 768px) {
+
     .container {
-        width: min( 100% - 28px, 640px );
+        width: min(
+            100% - 28px,
+            640px
+        );
     }
 
     /* Navbar */
@@ -1945,22 +2654,33 @@ button, input, select, textarea {
 
     .menu-btn {
         display: flex;
+
         width: 44px;
         height: 44px;
+
         border: 0;
+
         background: transparent;
+
         flex-direction: column;
+
         justify-content: center;
+
         gap: 5px;
+
         align-items: center;
+
         cursor: pointer;
     }
 
     .menu-btn span {
         width: 22px;
         height: 2px;
+
         background: var(--navy);
+
         border-radius: 4px;
+
         display: block;
     }
 
@@ -1968,14 +2688,25 @@ button, input, select, textarea {
 
     .mobile-menu {
         position: absolute;
+
         top: 72px;
+
         left: 0;
         right: 0;
-        background: rgba(255,255,255,.98);
-        border-top: 1px solid rgba(11,15,42,.08);
-        padding: 14px 20px 25px;
+
+        background:
+            rgba(255,255,255,.98);
+
+        border-top:
+            1px solid rgba(11,15,42,.08);
+
+        padding:
+            14px 20px 25px;
+
         display: none;
-        box-shadow: 0 20px 40px rgba(11,15,42,.08);
+
+        box-shadow:
+            0 20px 40px rgba(11,15,42,.08);
     }
 
     .mobile-menu.open {
@@ -1984,17 +2715,26 @@ button, input, select, textarea {
 
     .mobile-menu a {
         display: flex;
+
         justify-content: space-between;
+
         align-items: center;
+
         min-height: 52px;
+
         color: var(--navy);
+
         text-decoration: none;
+
         font-size: 14px;
-        border-bottom: 1px solid rgba(11,15,42,.08);
+
+        border-bottom:
+            1px solid rgba(11,15,42,.08);
     }
 
     .mobile-menu a:last-child {
         margin-top: 15px;
+
         border: 0;
     }
 
@@ -2010,16 +2750,21 @@ button, input, select, textarea {
 
     .hero-grid {
         grid-template-columns: 1fr;
-        padding: 72px 0 55px;
+
+        padding:
+            72px 0 55px;
+
         gap: 52px;
     }
 
     .hero h1 {
-        font-size: clamp(40px, 11vw, 58px);
+        font-size:
+            clamp(40px, 11vw, 58px);
     }
 
     .hero-copy > p {
         font-size: 14px;
+
         line-height: 1.75;
     }
 
@@ -2030,10 +2775,11 @@ button, input, select, textarea {
     .hero-actions .btn {
         width: auto;
     }
-
-    .hero-trust {
+.hero-trust {
         display: block;
-        padding: 18px 0 28px;
+
+        padding:
+            18px 0 28px;
     }
 
     .trust-line {
@@ -2042,7 +2788,9 @@ button, input, select, textarea {
 
     .mini-logos {
         overflow: hidden;
+
         gap: 24px;
+
         white-space: nowrap;
     }
 
@@ -2054,6 +2802,7 @@ button, input, select, textarea {
 
     .section-head {
         display: block;
+
         margin-bottom: 38px;
     }
 
@@ -2092,12 +2841,15 @@ button, input, select, textarea {
 
     /* AI */
 
-    .ai-band, .results, .audit {
+    .ai-band,
+    .results,
+    .audit {
         padding: 88px 0;
     }
 
     .ai-grid {
         grid-template-columns: 1fr;
+
         gap: 50px;
     }
 
@@ -2107,32 +2859,42 @@ button, input, select, textarea {
 
     .ai-features > div {
         min-height: 145px;
+
         padding: 22px;
     }
 
     /* Industries */
 
     .industry-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns:
+            repeat(2, 1fr);
+
         gap: 12px;
     }
 
     .industry-grid div {
         min-height: 110px;
+
         padding: 18px;
     }
 
     /* Stats */
 
     .stats {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns:
+            1fr 1fr;
+
         margin-top: 45px;
     }
 
     .stat {
         padding: 25px 16px;
-        border-right: 1px solid rgba(255,255,255,.11);
-        border-bottom: 1px solid rgba(255,255,255,.11);
+
+        border-right:
+            1px solid rgba(255,255,255,.11);
+
+        border-bottom:
+            1px solid rgba(255,255,255,.11);
     }
 
     .stat:first-child {
@@ -2173,13 +2935,19 @@ button, input, select, textarea {
 
     .timeline {
         grid-template-columns: 1fr;
+
         border-top: 0;
     }
 
-    .step, .step:first-child {
+    .step,
+    .step:first-child {
         padding: 25px 0;
+
         border-right: 0;
-        border-top: 1px solid rgba(255,255,255,.12);
+
+        border-top:
+            1px solid rgba(255,255,255,.12);
+
         min-height: 0;
     }
 
@@ -2202,7 +2970,9 @@ button, input, select, textarea {
     }
 
     .mission {
-        grid-template-columns: auto 1fr;
+        grid-template-columns:
+            auto 1fr;
+
         padding: 28px;
     }
 
@@ -2218,6 +2988,7 @@ button, input, select, textarea {
 
     .trust-grid {
         grid-template-columns: 1fr;
+
         gap: 40px;
     }
 
@@ -2249,6 +3020,7 @@ button, input, select, textarea {
 
     .faq-grid {
         grid-template-columns: 1fr;
+
         gap: 40px;
     }
 
@@ -2262,6 +3034,7 @@ button, input, select, textarea {
 
     .audit-grid {
         grid-template-columns: 1fr;
+
         gap: 40px;
     }
 
@@ -2287,27 +3060,36 @@ button, input, select, textarea {
 
     .footer-top {
         grid-template-columns: 1fr;
+
         gap: 35px;
     }
 
     .footer-links {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns:
+            1fr 1fr;
     }
 
     .contact-strip {
         grid-template-columns: 1fr;
     }
 
-    .contact-strip a, .contact-strip a:first-child {
+    .contact-strip a,
+    .contact-strip a:first-child {
         padding: 18px 0;
+
         border-right: 0;
-        border-bottom: 1px solid rgba(255,255,255,.10);
+
+        border-bottom:
+            1px solid rgba(255,255,255,.10);
     }
 
     .copyright .container {
         min-height: 95px;
+
         display: block;
+
         padding-top: 20px;
+
         padding-bottom: 25px;
     }
 
@@ -2321,40 +3103,69 @@ button, input, select, textarea {
 
     .mobile-actions {
         position: fixed;
+
         display: grid;
-        grid-template-columns: 1fr 1.2fr 1.2fr;
+
+        grid-template-columns:
+            1fr 1.2fr 1.2fr;
+
         bottom: 0;
+
         left: 0;
         right: 0;
+
         height: 61px;
-        background: rgba(11,15,42,.97);
+
+        background:
+            rgba(11,15,42,.97);
+
         z-index: 2000;
-        padding-bottom: env(safe-area-inset-bottom);
-        box-shadow: 0 -10px 35px rgba(0,0,0,.22);
+
+        padding-bottom:
+            env(safe-area-inset-bottom);
+
+        box-shadow:
+            0 -10px 35px rgba(0,0,0,.22);
     }
 
     .mobile-actions a {
         display: grid;
+
         place-items: center;
+
         color: #FFFFFF;
+
         text-decoration: none;
+
         font-size: 10px;
+
         font-weight: 800;
-        border-right: 1px solid rgba(255,255,255,.09);
+
+        border-right:
+            1px solid rgba(255,255,255,.09);
     }
 
     .mobile-actions a:last-child {
-        background: linear-gradient( 110deg, var(--orange), var(--amber) );
+        background:
+            linear-gradient(
+                110deg,
+                var(--orange),
+                var(--amber)
+            );
+
         color: #111326;
+
         border: 0;
     }
 }
+
 
 /* =========================================================
    30. SMALL MOBILE
    ========================================================= */
 
 @media (max-width: 520px) {
+
     .container {
         width: calc(100% - 22px);
     }
@@ -2368,7 +3179,8 @@ button, input, select, textarea {
     }
 
     .industry-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns:
+            1fr 1fr;
     }
 
     .footer-links {
@@ -2384,11 +3196,13 @@ button, input, select, textarea {
     }
 }
 
+
 /* =========================================================
    31. VERY SMALL MOBILE
    ========================================================= */
 
 @media (max-width: 390px) {
+
     .hero-grid {
         padding-top: 54px;
     }
@@ -2396,8 +3210,7 @@ button, input, select, textarea {
     .hero h1 {
         font-size: 37px;
     }
-
-    .section {
+.section {
         padding: 65px 0;
     }
 
@@ -2410,8 +3223,8 @@ button, input, select, textarea {
     }
 }
 
-/* Keep the business-growth illustration balanced on smaller screens. */
 
+/* Keep the business-growth illustration balanced on smaller screens. */
 @media (max-width: 1024px) {
     .hero-illustration {
         border-radius: 22px;
@@ -2426,25 +3239,32 @@ button, input, select, textarea {
     }
 }
 
+
 /* =========================================================
    32. REDUCED MOTION
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
 
     .reveal {
         opacity: 1;
+
         transform: none;
+
         transition: none;
     }
 
-    .btn, .service, .industry-grid div {
+    .btn,
+    .service,
+    .industry-grid div {
         transition: none;
     }
 }
+
 
 /* =========================================================
    33. IMPORTANT LOGO SAFETY
@@ -2455,8 +3275,8 @@ button, input, select, textarea {
 /*
    Keep the UpScalar brand assets contained within their lockups.
 */
-
-.brand-mark, .footer-logo-mark {
+.brand-mark,
+.footer-logo-mark {
     object-fit: contain !important;
 }
 
@@ -2476,7 +3296,6 @@ button, input, select, textarea {
 .blog:hover .blog-img img {
     transform: scale(1.04);
 }
-
 /* =================================
    AI SECTION — LIGHT THEME
 ================================= */
@@ -2489,7 +3308,6 @@ button, input, select, textarea {
 }
 
 /* Heading */
-
 .ai-band .ai-copy h2 {
     color: #11152F;
 }
@@ -2499,19 +3317,16 @@ button, input, select, textarea {
 }
 
 /* Description */
-
 .ai-band .ai-copy p {
     color: #667085;
 }
 
 /* Explore link */
-
 .ai-band .ai-copy .text-link {
     color: #11152F;
 }
 
 /* Feature cards */
-
 .ai-band .ai-features > div {
     background: #FFFFFF;
     border: 1px solid #E5E7EB;
@@ -2520,27 +3335,28 @@ button, input, select, textarea {
 }
 
 /* Card numbers */
-
 .ai-band .ai-features > div > span {
     color: #FF9D16;
 }
 
 /* Card titles */
-
 .ai-band .ai-features > div > b {
     color: #11152F;
 }
 
 /* Card descriptions */
-
 .ai-band .ai-features > div > small {
     color: #667085;
 }
-
-
-/* =========================================================
-   TEAM MEMBER PHOTOGRAPHS
-   ========================================================= */
+.founder .role {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.founder .role {
+    margin-bottom: 10px;
+}
+/* Team member photographs */
 
 .portrait {
     position: relative;
@@ -2560,16 +3376,11 @@ button, input, select, textarea {
     position: relative;
     z-index: 2;
 }
-
-/* ---------- Rayyan's portrait positioning ---------- */
-
+/* Center Rayyan's portrait */
 .founder:nth-child(3) .team-photo {
     transform: translateX(-12px) scale(1.08);
 }
-
-/* =========================================================
-   TESTIMONIAL GRID
-   ========================================================= */
+/* ===== TESTIMONIAL SIDE-BY-SIDE LAYOUT ===== */
 
 .testimonial-grid {
     display: grid !important;
@@ -2594,15 +3405,12 @@ button, input, select, textarea {
 }
 
 /* Mobile responsive */
-
 @media (max-width: 768px) {
     .testimonial-grid {
         grid-template-columns: 1fr;
         gap: 20px;
     }
-}
-
-/* ==========================================
+}/* ==========================================
    UPSCALAR PROJECT PORTFOLIO
 ========================================== */
 
@@ -2624,7 +3432,8 @@ button, input, select, textarea {
     border: 1px solid #e5e7eb;
     border-radius: 22px;
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .portfolio-card:hover {
@@ -2730,6 +3539,7 @@ button, input, select, textarea {
     transform: translate(3px, -3px);
 }
 
+
 /* Tablet */
 
 @media (max-width: 1000px) {
@@ -2737,6 +3547,7 @@ button, input, select, textarea {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
 
 /* Mobile */
 
@@ -2754,7 +3565,6 @@ button, input, select, textarea {
         font-size: 19px;
     }
 }
-
 /* ==========================================
    UPSCALAR PRICING SECTION
 ========================================== */
@@ -2784,6 +3594,7 @@ button, input, select, textarea {
     position: relative;
     z-index: 1;
 }
+
 
 /* ==========================================
    HEADER
@@ -2837,6 +3648,7 @@ button, input, select, textarea {
     flex-shrink: 0;
 }
 
+
 /* ==========================================
    WEBSITE PACKAGE GRID
 ========================================== */
@@ -2847,6 +3659,7 @@ button, input, select, textarea {
     gap: 15px;
     align-items: stretch;
 }
+
 
 /* ==========================================
    PACKAGE CARD
@@ -2861,7 +3674,10 @@ button, input, select, textarea {
     flex-direction: column;
     position: relative;
     min-width: 0;
-    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
 }
 
 .pricing-card:hover {
@@ -2907,6 +3723,7 @@ button, input, select, textarea {
     min-height: 61px;
     margin: 0;
 }
+
 
 /* ==========================================
    PACKAGE PRICE
@@ -2975,6 +3792,7 @@ button, input, select, textarea {
     font-weight: 800;
 }
 
+
 /* ==========================================
    PACKAGE BUTTON
 ========================================== */
@@ -3010,6 +3828,7 @@ button, input, select, textarea {
     color: #11152f;
 }
 
+
 /* ==========================================
    FEATURED BUSINESS PACKAGE
 ========================================== */
@@ -3041,15 +3860,18 @@ button, input, select, textarea {
     color: #8b94a8;
 }
 
-.featured h3, .featured .plan-price strong {
+.featured h3,
+.featured .plan-price strong {
     color: #11152f;
 }
 
-.featured .plan-description, .featured .plan-features li {
+.featured .plan-description,
+.featured .plan-features li {
     color: #59657b;
 }
 
-.featured .plan-price > span, .featured .features-heading {
+.featured .plan-price > span,
+.featured .features-heading {
     color: #8790a2;
 }
 
@@ -3072,6 +3894,7 @@ button, input, select, textarea {
     background: #ef8500;
 }
 
+
 /* ==========================================
    PACKAGE CAPTION
 ========================================== */
@@ -3091,6 +3914,7 @@ button, input, select, textarea {
     color: #ff9d16;
     font-size: 15px;
 }
+
 
 /* ==========================================
    ADDITIONAL SERVICES
@@ -3169,6 +3993,7 @@ button, input, select, textarea {
     margin: 0 0 22px;
 }
 
+
 /* Add-on price rows */
 
 .addon-list {
@@ -3219,6 +4044,7 @@ button, input, select, textarea {
 .addon-link:hover {
     color: #ff9d16;
 }
+
 
 /* ==========================================
    ADDITIONAL COSTS / EXCLUSIONS
@@ -3277,6 +4103,7 @@ button, input, select, textarea {
     line-height: 1.6;
 }
 
+
 /* ==========================================
    FINAL CTA
 ========================================== */
@@ -3288,7 +4115,12 @@ button, input, select, textarea {
     gap: 35px;
     padding: 42px;
     border-radius: 17px;
-    background: linear-gradient( 120deg, rgba(255, 157, 22, 0.12), rgba(255, 255, 255, 0.045) );
+    background:
+        linear-gradient(
+            120deg,
+            rgba(255, 157, 22, 0.12),
+            rgba(255, 255, 255, 0.045)
+        );
     border: 1px solid rgba(255, 157, 22, 0.25);
 }
 
@@ -3328,11 +4160,13 @@ button, input, select, textarea {
     transform: translateY(-3px);
 }
 
+
 /* ==========================================
    TABLET RESPONSIVENESS
 ========================================== */
 
 @media (max-width: 1100px) {
+
     .pricing-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
@@ -3349,13 +4183,16 @@ button, input, select, textarea {
     .pricing-header-note {
         max-width: 220px;
     }
+
 }
+
 
 /* ==========================================
    MOBILE RESPONSIVENESS
 ========================================== */
 
 @media (max-width: 700px) {
+
     .pricing-header {
         flex-direction: column;
         gap: 20px;
@@ -3398,9 +4235,11 @@ button, input, select, textarea {
         width: 100%;
         text-align: center;
     }
+
 }
 
 @media (max-width: 420px) {
+
     .pricing-header h2 {
         font-size: 38px;
     }
@@ -3412,4 +4251,5 @@ button, input, select, textarea {
     .addon-list > div {
         gap: 8px;
     }
+
 }
